@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-28T21:12:52+00:00",
+  "generado": "2026-11-30T07:55:10+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -65,13 +65,13 @@
       "descripcion": "Anime, series, películas y juegos en un solo sitio: rankings en tiempo real, fichas y tu lista personal.",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/zenith.png",
       "paquete": "com.yuk1katsume.zenith",
-      "versionCode": 3,
-      "versionName": "1.1.1",
-      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.1.1/zenith-1.1.1-3.apk",
-      "sha256": "ab5040986ddada3e157b162ef180e0aa8bac3c18e9f75f3e8412d52cfeb19a98",
+      "versionCode": 4,
+      "versionName": "1.1.2",
+      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.1.2/zenith-1.1.2-4.apk",
+      "sha256": "8d858afb610fcb759c935eb594d0674b5c6b91b3fb760794dfd3610af57fc5fd",
       "tamano": 3388597,
-      "notas": "## Novedades\n\n- **Icono nuevo adaptado a cada móvil:** el icono ya no aparece dentro de un marco blanco; ahora ocupa la forma del lanzador (círculo, squircle o cuadrado redondeado).\n\nActualización directa desde la 1.1.0, sin perder datos.",
-      "publicado": "2026-11-28T21:12:41Z",
+      "notas": "- La cuenta atrás del Horario ya no desaparece al editar un anime ni cuando AniList falla.\n- Sin días ni horas inventados: solo se muestra el horario real.\n- Corregida una hora de desfase en algunos horarios y la zona se muestra como CET.\n- Las etiquetas del Horario ya no tapan el título.\n- El contenido ya no queda bajo la barra de estado ni tras la barra inferior.",
+      "publicado": "2026-11-30T07:54:58Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/zenith/1.webp",
