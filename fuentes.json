@@ -51,6 +51,15 @@
         "capturas/zenith/4.webp",
         "capturas/zenith/5.webp"
       ]
+    },
+    {
+      "id": "evolve",
+      "color": "#C0266D",
+      "nombre": "Evolve",
+      "descripcion": "Crecer juntos, poquito a poco: tu pareja anota lo que mejorar y tus logros, y tú ves tu evolución con gráficas. (Beta)",
+      "icono": "iconos/evolve.png",
+      "repo": "Yuk1Katsume/evolve-releases",
+      "tipo": "release_apk"
     }
   ]
 }
