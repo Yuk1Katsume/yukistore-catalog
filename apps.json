@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-01T15:31:16+00:00",
+  "generado": "2026-12-01T20:01:11+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -88,13 +88,13 @@
       "descripcion": "Crecer juntos, poquito a poco: tu pareja anota lo que mejorar y tus logros, y tú ves tu evolución con gráficas. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/evolve.png",
       "paquete": "com.yuk1katsume.evolve",
-      "versionCode": 2,
-      "versionName": "0.1.0-beta.2",
-      "url": "https://github.com/Yuk1Katsume/evolve-releases/releases/download/v0.1.0-beta.2/evolve-0.1.0-beta.2-2.apk",
-      "sha256": "248cfec0244426f1299e52d51fa53c722d8fb086961aa3bce1f732e3c3d11a74",
-      "tamano": 55717982,
-      "notas": "Arreglo: al borrar una categoría o una anotación, ahora desaparece al momento (antes había que reiniciar la app).",
-      "publicado": "2026-12-01T15:31:04Z",
+      "versionCode": 3,
+      "versionName": "0.2.0-beta.1",
+      "url": "https://github.com/Yuk1Katsume/evolve-releases/releases/download/v0.2.0-beta.1/evolve-0.2.0-beta.1-3.apk",
+      "sha256": "f9e0bf7ac04df70f50f23814cf0e854da765009e5bf3250a1d389d1481dbe104",
+      "tamano": 57907983,
+      "notas": "Novedades: nombres y géneros de la pareja en Ajustes, saludos personalizados y recordatorios a las 8, 12, 16 y 20 h con mensajes variados.",
+      "publicado": "2026-12-01T20:00:59Z",
       "oculta": false,
       "capturas": [],
       "color": "#C0266D"
