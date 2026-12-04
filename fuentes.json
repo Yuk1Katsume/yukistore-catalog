@@ -60,6 +60,15 @@
       "icono": "iconos/evolve.png",
       "repo": "Yuk1Katsume/evolve-releases",
       "tipo": "release_apk"
+    },
+    {
+      "id": "simbio",
+      "color": "#7C5CFF",
+      "nombre": "Simbio",
+      "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
+      "icono": "iconos/simbio.png",
+      "repo": "Yuk1Katsume/simbio-releases",
+      "tipo": "release_apk"
     }
   ]
 }
