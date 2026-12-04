@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T08:59:09+00:00",
+  "generado": "2026-12-04T15:36:08+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 7,
-      "versionName": "0.5.0-beta.2",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.2/simbio-0.5.0-beta.2-7.apk",
-      "sha256": "c1fe7d64349d196fdf13fa11147caa9e17db0b480cb9e284cf788a5abd26c19e",
-      "tamano": 80574901,
-      "notas": "Nuevo inicio antes de iniciar sesión: bienvenida animada, aviso del SISTEMA y un cuestionario corto (objetivo, cuerpo, actividad, entreno, sueño y dieta). Al terminar te calcula el plan: calorías y macros, curva hasta tu peso objetivo con fecha estimada, semana día a día, IMC, agua y stats de inicio. Después puedes crear cuenta o seguir sin cuenta.",
-      "publicado": "2026-12-04T08:58:54Z",
+      "versionCode": 8,
+      "versionName": "0.5.0-beta.3",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.3/simbio-0.5.0-beta.3-8.apk",
+      "sha256": "cc2be14f0f9b1d0810fc3ae4f56c00cb58ebe68621d742ccff61df076f38ddad",
+      "tamano": 82086364,
+      "notas": "Entreno editable: elige ejercicios, series, repeticiones y descanso de cada día, con una base de 97 ejercicios y los tuyos propios. Sugerencias para subir peso, historial por ejercicio, temporizador de descanso, tiempo y kcal de cada sesión. Actividades y salud del reloj vía Health Connect (sueño, pulso, SpO2, VFC y más), también en segundo plano. Nueva Despensa: apunta lo que tienes en casa y mira qué recetas puedes hacer o pide ideas a la IA. El coach ahora te propone recetas, rutinas y alimentos para apuntar con un toque.",
+      "publicado": "2026-12-04T15:35:57Z",
       "oculta": false,
       "capturas": [],
       "color": "#7C5CFF"
