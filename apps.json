@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T04:27:09+00:00",
+  "generado": "2026-12-04T08:59:09+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 6,
-      "versionName": "0.5.0-beta.1",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.1/simbio-0.5.0-beta.1-6.apk",
-      "sha256": "362320ccfbc0d6e21f5ef8bc2bdae402b3df39e6157ebc3b314b2f38bfffe4a6",
-      "tamano": 79607249,
-      "notas": "Primera beta en YukiStore: comida y entreno en un solo sistema. Añadir alimento con recetas, lista, buscador, escáner (foto y código de barras) y voz; rachas y logros; medidas con figura.",
-      "publicado": "2026-12-04T04:26:32Z",
+      "versionCode": 7,
+      "versionName": "0.5.0-beta.2",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.2/simbio-0.5.0-beta.2-7.apk",
+      "sha256": "c1fe7d64349d196fdf13fa11147caa9e17db0b480cb9e284cf788a5abd26c19e",
+      "tamano": 80574901,
+      "notas": "Nuevo inicio antes de iniciar sesión: bienvenida animada, aviso del SISTEMA y un cuestionario corto (objetivo, cuerpo, actividad, entreno, sueño y dieta). Al terminar te calcula el plan: calorías y macros, curva hasta tu peso objetivo con fecha estimada, semana día a día, IMC, agua y stats de inicio. Después puedes crear cuenta o seguir sin cuenta.",
+      "publicado": "2026-12-04T08:58:54Z",
       "oculta": false,
       "capturas": [],
       "color": "#7C5CFF"
