@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-05T15:44:28+00:00",
+  "generado": "2026-12-05T21:49:50+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 12,
-      "versionName": "0.5.0-beta.7",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.7/simbio-0.5.0-beta.7-12.apk",
-      "sha256": "d34bf2bd36b09b339f7ef2bb6d030320ef2578ac09e1c9db1e8d4aa87e3f8313",
-      "tamano": 82381396,
-      "notas": "- Todos los avisos de la IA (coach, fotos, recetas) muestran el error real para poder diagnosticarlo.",
-      "publicado": "2026-12-05T15:44:17Z",
+      "versionCode": 13,
+      "versionName": "0.5.0-beta.8",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.8/simbio-0.5.0-beta.8-13.apk",
+      "sha256": "9719a3e500f5e74a02e8e128cd449bfd8f6ac25061e2d17cac7fa9df236d8d3d",
+      "tamano": 82600852,
+      "notas": "**Coach**\n- Mantén pulsado un mensaje para copiarlo, editarlo y volver a preguntar, o borrarlo. En las respuestas, botones de copiar y rehacer.\n- Interfaz nueva del chat: avatar, separadores por día, hora, animación mientras escribe, negritas y viñetas.\n- Botón ➕: foto de la galería, hacer una foto o archivo (PDF, texto, CSV). El coach lee el archivo y puedes seguir preguntando por él.\n- Si una pregunta falla o se queda sin respuesta, botón para reintentar.\n\n**Entreno**\n- «Añadir ejercicio a hoy» (y «Entrenar hoy igualmente» en días de descanso), con ejercicios del catálogo o creados por ti.\n\n**Claude**\n- La app sube el resumen del coach para usarlo desde el MCP de Simbio en Claude.",
+      "publicado": "2026-12-05T21:49:39Z",
       "oculta": false,
       "capturas": [],
       "color": "#7C5CFF"
