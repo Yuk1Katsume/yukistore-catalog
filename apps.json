@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-04T20:24:10+00:00",
+  "generado": "2026-12-05T03:29:54+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 9,
-      "versionName": "0.5.0-beta.4",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.4/simbio-0.5.0-beta.4-9.apk",
-      "sha256": "7487701f486287275c186e871875d3fb73582494e9bd140f1a09f13096867958",
-      "tamano": 82184664,
-      "notas": "Corrige el cierre al abrir la app de la beta.3. Incluye todo lo de la beta.3: entreno editable con base de 97 ejercicios, salud del reloj vía Health Connect (también en segundo plano), Despensa con recetas y coach que propone recetas, rutinas y alimentos.",
-      "publicado": "2026-12-04T20:23:50Z",
+      "versionCode": 10,
+      "versionName": "0.5.0-beta.5",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.5/simbio-0.5.0-beta.5-10.apk",
+      "sha256": "190e54dd9c65863454efa00b5a17c96a88e6fee57d356c453b94e2dff0f64e0f",
+      "tamano": 82381392,
+      "notas": "- Composición corporal del reloj en Progreso (peso, grasa, masa magra, agua, metabolismo basal).\n- Las calorías usan el metabolismo basal medido por el reloj (se puede desactivar en Perfil).\n- Tarjeta de sueño ampliada: puntuación de Simbio, latencia, fases, siestas.\n- Gráficas nocturnas de oxígeno, pulso y temperatura de la piel.\n- Arreglo: el sueño cuenta en el día en que termina.\n- Tras actualizar, pulsa \"Dar acceso\" en Salud para los nuevos datos.",
+      "publicado": "2026-12-05T03:29:21Z",
       "oculta": false,
       "capturas": [],
       "color": "#7C5CFF"
