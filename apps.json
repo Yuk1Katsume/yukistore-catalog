@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-05T14:28:30+00:00",
+  "generado": "2026-12-05T15:44:28+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 11,
-      "versionName": "0.5.0-beta.6",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.6/simbio-0.5.0-beta.6-11.apk",
-      "sha256": "2f76eda4945d95f66fb77a52670bc73c8171657b5d584b02809df60b1748aa94",
-      "tamano": 82381392,
-      "notas": "- Coach más robusto: si algún dato del día da problemas, responde igualmente con el resto.\n- Si el coach o la IA fallan, el aviso muestra el error real para poder arreglarlo.",
-      "publicado": "2026-12-05T14:28:14Z",
+      "versionCode": 12,
+      "versionName": "0.5.0-beta.7",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.7/simbio-0.5.0-beta.7-12.apk",
+      "sha256": "d34bf2bd36b09b339f7ef2bb6d030320ef2578ac09e1c9db1e8d4aa87e3f8313",
+      "tamano": 82381396,
+      "notas": "- Todos los avisos de la IA (coach, fotos, recetas) muestran el error real para poder diagnosticarlo.",
+      "publicado": "2026-12-05T15:44:17Z",
       "oculta": false,
       "capturas": [],
       "color": "#7C5CFF"
