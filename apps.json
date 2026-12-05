@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-05T21:49:50+00:00",
+  "generado": "2026-12-05T22:50:44+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 13,
-      "versionName": "0.5.0-beta.8",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.8/simbio-0.5.0-beta.8-13.apk",
-      "sha256": "9719a3e500f5e74a02e8e128cd449bfd8f6ac25061e2d17cac7fa9df236d8d3d",
-      "tamano": 82600852,
-      "notas": "**Coach**\n- Mantén pulsado un mensaje para copiarlo, editarlo y volver a preguntar, o borrarlo. En las respuestas, botones de copiar y rehacer.\n- Interfaz nueva del chat: avatar, separadores por día, hora, animación mientras escribe, negritas y viñetas.\n- Botón ➕: foto de la galería, hacer una foto o archivo (PDF, texto, CSV). El coach lee el archivo y puedes seguir preguntando por él.\n- Si una pregunta falla o se queda sin respuesta, botón para reintentar.\n\n**Entreno**\n- «Añadir ejercicio a hoy» (y «Entrenar hoy igualmente» en días de descanso), con ejercicios del catálogo o creados por ti.\n\n**Claude**\n- La app sube el resumen del coach para usarlo desde el MCP de Simbio en Claude.",
-      "publicado": "2026-12-05T21:49:39Z",
+      "versionCode": 14,
+      "versionName": "0.5.0-beta.9",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.9/simbio-0.5.0-beta.9-14.apk",
+      "sha256": "5d02e4fa18f2c73fcf032c33bd4303be06e633768237309e3b77280398817cdb",
+      "tamano": 82798100,
+      "notas": "**Entreno**\n- Calentamiento, cardio final y vuelta a la calma como pasos del entreno: apunta los minutos y márcalos como hechos. En el cardio, también km/h, % de inclinación y distancia.\n- Pantalla de Entreno renovada: cabecera con el progreso del día (\"2 de 3 pasos\"), pasos numerados y tarjetas de ejercicio con el peso sugerido y la clave técnica.\n- Editar plan: activa calentamiento, cardio final y vuelta a la calma en cada día, con minutos y qué hacer. En cada ejercicio puedes poner el peso sugerido y una clave técnica.\n- Nuevo ejercicio: Aductores en máquina.\n\n**Coach**\n- Ve tus calentamientos, cardio y estiramientos, y puede proponer días que los incluyan, con pesos y notas técnicas.",
+      "publicado": "2026-12-05T22:50:32Z",
       "oculta": false,
       "capturas": [],
       "color": "#7C5CFF"
