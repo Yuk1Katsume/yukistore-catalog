@@ -68,7 +68,15 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "iconos/simbio.png",
       "repo": "Yuk1Katsume/simbio-releases",
-      "tipo": "release_apk"
+      "tipo": "release_apk",
+      "capturas": [
+        "capturas/simbio/1.webp",
+        "capturas/simbio/2.webp",
+        "capturas/simbio/3.webp",
+        "capturas/simbio/4.webp",
+        "capturas/simbio/5.webp",
+        "capturas/simbio/6.webp"
+      ]
     }
   ]
 }
