@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-08T13:31:42+00:00",
+  "generado": "2026-12-08T19:06:16+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -113,7 +113,14 @@
       "notas": "**Registro de comida**\n- Selector de semana arriba: cambia de día y apunta en cualquier fecha. Los días con comida apuntada llevan un punto.\n- Tarjeta de calorías nueva: arco con lo que llevas, tu rango recomendado y lo que te queda, y barras de proteína, carbohidratos y grasas. Desliza para ver azúcares, fibra, sal y grasa saturada.\n- Tarjetas de comida con foto, marca, cantidad y kcal de cada alimento. Toca para editar y desliza para borrar (se puede deshacer).\n- Ficha de alimento: valores, reparto de macros e información nutricional. Elige cantidad y unidad: ración del envase (\"2 raciones (58 g)\"), gramos o tus propias porciones (\"Crear porción\", p. ej. cucharada = 15 g).\n\n**Escanear**\n- Una sola cámara en directo con selector «Código» / «Foto del plato». La foto lleva disparador sobre la vista, galería, linterna y pista opcional.\n\n**Despensa**\n- Escanea el código de barras para guardar productos con foto y valores, y apúntalos desde la despensa.\n\n**Arreglos**\n- El buscador de alimentos vuelve a funcionar (Open Food Facts cambió su buscador).",
       "publicado": "2026-12-06T11:23:02Z",
       "oculta": false,
-      "capturas": [],
+      "capturas": [
+        "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
+        "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/2.webp",
+        "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/3.webp",
+        "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/4.webp",
+        "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/5.webp",
+        "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/6.webp"
+      ],
       "color": "#7C5CFF"
     }
   ]
