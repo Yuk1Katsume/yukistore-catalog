@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T13:25:10+00:00",
+  "generado": "2026-12-09T13:31:22+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -8,13 +8,13 @@
       "descripcion": "La tienda de apps de Yuki: instala y actualiza todas sus apps desde un solo sitio.",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/yukistore.png",
       "paquete": "com.yuk1katsume.yukistore",
-      "versionCode": 2,
-      "versionName": "1.1.0",
-      "url": "https://github.com/Yuk1Katsume/yukistore-catalog/releases/download/v1.1.0/yukistore-1.1.0-2.apk",
-      "sha256": "0c8a0f7ffb433ab110894c621044702343f449039717fd593aed1756a8621403",
-      "tamano": 49485388,
-      "notas": "Novedades de YukiStore 1.1.0\n\n- Pantalla de inicio renovada: apps destacadas con su color y tarjetas más claras.\n- Avisos de actualizaciones aunque no abras la tienda (cada 6 horas).\n- Capturas de pantalla en la ficha de cada app, con zoom a pantalla completa.",
-      "publicado": "2026-11-21T09:58:49Z",
+      "versionCode": 3,
+      "versionName": "1.1.1",
+      "url": "https://github.com/Yuk1Katsume/yukistore-catalog/releases/download/v1.1.1/yukistore-1.1.1-3.apk",
+      "sha256": "b4d3e0460d736132d01e36565ac4e9515a6a96b0dda993be0379ae83ea04b5af",
+      "tamano": 49550920,
+      "notas": "Las apps nuevas aparecen enseguida después de publicarse (antes podían tardar hasta 5 minutos).",
+      "publicado": "2026-12-09T13:31:00Z",
       "oculta": true,
       "capturas": [],
       "color": "#7C4DFF"
