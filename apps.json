@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T11:31:28+00:00",
+  "generado": "2026-12-09T13:25:10+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 17,
-      "versionName": "0.5.0-beta.12",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.12/simbio-0.5.0-beta.12-17.apk",
-      "sha256": "4b2998e87e61b30d9a3ec08aa01b8cf130a7820cb4d90111e7d002e8b501599d",
-      "tamano": 84523819,
-      "notas": "Nuevo: tu avatar en pixel art en la pantalla de Hoy. Respira, saluda de vez en cuando y, si la tocas, salta de alegría. Te dice cómo va el día y se pone contenta cuando completas todas las misiones.",
-      "publicado": "2026-12-09T11:31:05Z",
+      "versionCode": 18,
+      "versionName": "0.5.0-beta.13",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.13/simbio-0.5.0-beta.13-18.apk",
+      "sha256": "211ba20bf618d56e847a0675c4bb5b34bb4482a1e2c333eba9101009a5f065b8",
+      "tamano": 84638724,
+      "notas": "Tu avatar también sale en el reloj (actualiza el reloj a la 0.1.3). En el reloj hay un tile nuevo de agua: al sumar un vaso, la avatar se lo bebe.",
+      "publicado": "2026-12-09T13:24:54Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
