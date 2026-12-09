@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T10:57:43+00:00",
+  "generado": "2026-12-09T11:31:28+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 16,
-      "versionName": "0.5.0-beta.11",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.11/simbio-0.5.0-beta.11-16.apk",
-      "sha256": "98bbc320f4e146727bea7e8f5ed75c7db9672e431d10eac842d50c69fc234a29",
-      "tamano": 84404351,
-      "notas": "Nuevo: vincula tu Galaxy Watch desde Perfil → ⌚ Reloj con el código que enseña la app del reloj. El móvil envía al reloj tus objetivos y el entreno del día, y lo que apuntes en el reloj llega al momento.",
-      "publicado": "2026-12-09T10:57:18Z",
+      "versionCode": 17,
+      "versionName": "0.5.0-beta.12",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.12/simbio-0.5.0-beta.12-17.apk",
+      "sha256": "4b2998e87e61b30d9a3ec08aa01b8cf130a7820cb4d90111e7d002e8b501599d",
+      "tamano": 84523819,
+      "notas": "Nuevo: tu avatar en pixel art en la pantalla de Hoy. Respira, saluda de vez en cuando y, si la tocas, salta de alegría. Te dice cómo va el día y se pone contenta cuando completas todas las misiones.",
+      "publicado": "2026-12-09T11:31:05Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
