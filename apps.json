@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-08T19:06:16+00:00",
+  "generado": "2026-12-09T10:57:43+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 15,
-      "versionName": "0.5.0-beta.10",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.10/simbio-0.5.0-beta.10-15.apk",
-      "sha256": "592c08752f3ecbeffc3324dabb19ea75a5479272ed3c5c130cb1967e50de9ee8",
-      "tamano": 84289663,
-      "notas": "**Registro de comida**\n- Selector de semana arriba: cambia de día y apunta en cualquier fecha. Los días con comida apuntada llevan un punto.\n- Tarjeta de calorías nueva: arco con lo que llevas, tu rango recomendado y lo que te queda, y barras de proteína, carbohidratos y grasas. Desliza para ver azúcares, fibra, sal y grasa saturada.\n- Tarjetas de comida con foto, marca, cantidad y kcal de cada alimento. Toca para editar y desliza para borrar (se puede deshacer).\n- Ficha de alimento: valores, reparto de macros e información nutricional. Elige cantidad y unidad: ración del envase (\"2 raciones (58 g)\"), gramos o tus propias porciones (\"Crear porción\", p. ej. cucharada = 15 g).\n\n**Escanear**\n- Una sola cámara en directo con selector «Código» / «Foto del plato». La foto lleva disparador sobre la vista, galería, linterna y pista opcional.\n\n**Despensa**\n- Escanea el código de barras para guardar productos con foto y valores, y apúntalos desde la despensa.\n\n**Arreglos**\n- El buscador de alimentos vuelve a funcionar (Open Food Facts cambió su buscador).",
-      "publicado": "2026-12-06T11:23:02Z",
+      "versionCode": 16,
+      "versionName": "0.5.0-beta.11",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.11/simbio-0.5.0-beta.11-16.apk",
+      "sha256": "98bbc320f4e146727bea7e8f5ed75c7db9672e431d10eac842d50c69fc234a29",
+      "tamano": 84404351,
+      "notas": "Nuevo: vincula tu Galaxy Watch desde Perfil → ⌚ Reloj con el código que enseña la app del reloj. El móvil envía al reloj tus objetivos y el entreno del día, y lo que apuntes en el reloj llega al momento.",
+      "publicado": "2026-12-09T10:57:18Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
