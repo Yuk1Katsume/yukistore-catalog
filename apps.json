@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-09T13:31:22+00:00",
+  "generado": "2026-12-12T11:28:18+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -65,13 +65,13 @@
       "descripcion": "Anime, series, películas y juegos en un solo sitio: rankings en tiempo real, fichas y tu lista personal.",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/zenith.png",
       "paquete": "com.yuk1katsume.zenith",
-      "versionCode": 4,
-      "versionName": "1.1.2",
-      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.1.2/zenith-1.1.2-4.apk",
-      "sha256": "8d858afb610fcb759c935eb594d0674b5c6b91b3fb760794dfd3610af57fc5fd",
-      "tamano": 3388597,
-      "notas": "- La cuenta atrás del Horario ya no desaparece al editar un anime ni cuando AniList falla.\n- Sin días ni horas inventados: solo se muestra el horario real.\n- Corregida una hora de desfase en algunos horarios y la zona se muestra como CET.\n- Las etiquetas del Horario ya no tapan el título.\n- El contenido ya no queda bajo la barra de estado ni tras la barra inferior.",
-      "publicado": "2026-11-30T07:54:58Z",
+      "versionCode": 5,
+      "versionName": "1.2.0",
+      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.2.0/zenith-1.2.0-5.apk",
+      "sha256": "2ff0f8567095437e60c9616c5549746572b9c07bcedcf302004a80aac18653b7",
+      "tamano": 4122753,
+      "notas": "- Nuevo widget «Se emite hoy»: los animes de tu lista que se emiten hoy, en la pantalla de inicio.\n- Tres tamaños, con póster, hora y cuenta atrás en vivo hasta el próximo episodio.\n- Toca un anime para abrir su ficha o la cabecera para ir al Horario.",
+      "publicado": "2026-12-12T11:28:07Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/zenith/1.webp",
