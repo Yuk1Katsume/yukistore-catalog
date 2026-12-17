@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T18:03:49+00:00",
+  "generado": "2026-12-17T18:22:09+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 21,
-      "versionName": "0.5.0-beta.16",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.16/simbio-0.5.0-beta.16-21.apk",
-      "sha256": "1019fc742eb1f25d8bc6683504298fed707eb3089c04a318baef0be8d70b1cd6",
-      "tamano": 89916532,
-      "notas": "Cambiar kg/lb es más fácil: toca la unidad dentro de la casilla de peso de cada serie. El reloj recibe tu sexo y peso para calcular las kcal quemadas por el pulso. Actualiza también el reloj a la 0.1.5.",
-      "publicado": "2026-12-17T18:03:37Z",
+      "versionCode": 22,
+      "versionName": "0.5.0-beta.17",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.17/simbio-0.5.0-beta.17-22.apk",
+      "sha256": "08784b35f6aaf1835bd2543b55490f0948911afe3bb6a701de8b7e69ea962591",
+      "tamano": 89982072,
+      "notas": "Bebida del gym: apunta tu Yanga de Basic-Fit (6 sabores, 500 ml / 750 ml / 1 L) y cuenta como agua. Berry Boost y Watermelon Wave apuntan su cafeína y ves el total del día.",
+      "publicado": "2026-12-17T18:21:50Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
