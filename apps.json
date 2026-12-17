@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-12T11:28:18+00:00",
+  "generado": "2026-12-17T16:59:43+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 18,
-      "versionName": "0.5.0-beta.13",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.13/simbio-0.5.0-beta.13-18.apk",
-      "sha256": "211ba20bf618d56e847a0675c4bb5b34bb4482a1e2c333eba9101009a5f065b8",
-      "tamano": 84638724,
-      "notas": "Tu avatar también sale en el reloj (actualiza el reloj a la 0.1.3). En el reloj hay un tile nuevo de agua: al sumar un vaso, la avatar se lo bebe.",
-      "publicado": "2026-12-09T13:24:54Z",
+      "versionCode": 19,
+      "versionName": "0.5.0-beta.14",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.14/simbio-0.5.0-beta.14-19.apk",
+      "sha256": "a3396896d715bdd57a855fed6f47b417dfa6a4ac3b873d0b91dc56692a84d722",
+      "tamano": 89883720,
+      "notas": "Una sola cámara para código de barras y fotos; cada comida guarda su foto. Los platos (de foto, de tus recetas o del menú) se apuntan como uno solo y puedes cambiar la ración o los ingredientes de ese día. Nueva lista de la compra con precios por tienda (Lidl, Jumbo, AH), descuentos, gasto por semana y mes, menú semanal con presupuesto e ideas de recetas con lo que tienes.",
+      "publicado": "2026-12-17T16:59:30Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
