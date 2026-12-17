@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T16:59:43+00:00",
+  "generado": "2026-12-17T17:40:52+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 19,
-      "versionName": "0.5.0-beta.14",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.14/simbio-0.5.0-beta.14-19.apk",
-      "sha256": "a3396896d715bdd57a855fed6f47b417dfa6a4ac3b873d0b91dc56692a84d722",
-      "tamano": 89883720,
-      "notas": "Una sola cámara para código de barras y fotos; cada comida guarda su foto. Los platos (de foto, de tus recetas o del menú) se apuntan como uno solo y puedes cambiar la ración o los ingredientes de ese día. Nueva lista de la compra con precios por tienda (Lidl, Jumbo, AH), descuentos, gasto por semana y mes, menú semanal con presupuesto e ideas de recetas con lo que tienes.",
-      "publicado": "2026-12-17T16:59:30Z",
+      "versionCode": 20,
+      "versionName": "0.5.0-beta.15",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.15/simbio-0.5.0-beta.15-20.apk",
+      "sha256": "28dc43e3a05ac64800bf8e7e7a481ef356fa54e0a76f540d481e01e9c3ce7a33",
+      "tamano": 89900104,
+      "notas": "Peso en libras para las máquinas que van en lb (se ve y se apunta en lb; también en el reloj). El reloj recibe tu edad para las zonas de pulso. Actualiza también el reloj a la 0.1.4: pantalla fija durante el entreno y zonas de pulso como Samsung Health.",
+      "publicado": "2026-12-17T17:40:13Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
