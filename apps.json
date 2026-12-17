@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T17:40:52+00:00",
+  "generado": "2026-12-17T18:03:49+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 20,
-      "versionName": "0.5.0-beta.15",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.15/simbio-0.5.0-beta.15-20.apk",
-      "sha256": "28dc43e3a05ac64800bf8e7e7a481ef356fa54e0a76f540d481e01e9c3ce7a33",
-      "tamano": 89900104,
-      "notas": "Peso en libras para las máquinas que van en lb (se ve y se apunta en lb; también en el reloj). El reloj recibe tu edad para las zonas de pulso. Actualiza también el reloj a la 0.1.4: pantalla fija durante el entreno y zonas de pulso como Samsung Health.",
-      "publicado": "2026-12-17T17:40:13Z",
+      "versionCode": 21,
+      "versionName": "0.5.0-beta.16",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.16/simbio-0.5.0-beta.16-21.apk",
+      "sha256": "1019fc742eb1f25d8bc6683504298fed707eb3089c04a318baef0be8d70b1cd6",
+      "tamano": 89916532,
+      "notas": "Cambiar kg/lb es más fácil: toca la unidad dentro de la casilla de peso de cada serie. El reloj recibe tu sexo y peso para calcular las kcal quemadas por el pulso. Actualiza también el reloj a la 0.1.5.",
+      "publicado": "2026-12-17T18:03:37Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
