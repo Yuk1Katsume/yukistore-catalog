@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-17T18:22:09+00:00",
+  "generado": "2026-12-20T12:11:07+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 22,
-      "versionName": "0.5.0-beta.17",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.17/simbio-0.5.0-beta.17-22.apk",
-      "sha256": "08784b35f6aaf1835bd2543b55490f0948911afe3bb6a701de8b7e69ea962591",
-      "tamano": 89982072,
-      "notas": "Bebida del gym: apunta tu Yanga de Basic-Fit (6 sabores, 500 ml / 750 ml / 1 L) y cuenta como agua. Berry Boost y Watermelon Wave apuntan su cafeína y ves el total del día.",
-      "publicado": "2026-12-17T18:21:50Z",
+      "versionCode": 23,
+      "versionName": "0.5.0-beta.18",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.18/simbio-0.5.0-beta.18-23.apk",
+      "sha256": "d153d44a5f46171e0bc06a888875e636be90d4fc7c1efa24925d79cadbcc420b",
+      "tamano": 91309284,
+      "notas": "Adjunta tus fotos de progreso al coach para comparar tu evolución (solo en cuentas con la función activada) y mejoras internas de sincronización.",
+      "publicado": "2026-12-20T10:30:03Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
