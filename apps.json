@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-20T20:09:48+00:00",
+  "generado": "2026-12-22T12:30:08+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 23,
-      "versionName": "0.5.0-beta.18",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.18/simbio-0.5.0-beta.18-23.apk",
-      "sha256": "d153d44a5f46171e0bc06a888875e636be90d4fc7c1efa24925d79cadbcc420b",
-      "tamano": 91309284,
-      "notas": "Adjunta tus fotos de progreso al coach para comparar tu evolución (solo en cuentas con la función activada) y mejoras internas de sincronización.",
-      "publicado": "2026-12-20T10:30:03Z",
+      "versionCode": 24,
+      "versionName": "0.5.0-beta.19",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.19/simbio-0.5.0-beta.19-24.apk",
+      "sha256": "c0f01a627618f6f84b8b71db797c5cb78702cf1c62554d07121f35c298b2e7f3",
+      "tamano": 92440656,
+      "notas": "Tarjeta «Próximas tomas» en Progreso: cuándo toca pesarte, medir la composición, las medidas y las fotos, con guía de cómo medir cada zona. Recordatorios por la mañana (hora fija o antes de tu primer evento del calendario), con pausa y posponer. Confirmación al borrar peso y medidas, edición desde el historial y aviso si una medida cambia mucho en pocos días. El entreno del reloj guarda pulso medio, máximo y zonas.",
+      "publicado": "2026-12-22T10:35:10Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
