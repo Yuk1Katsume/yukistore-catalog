@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T21:41:31+00:00",
+  "generado": "2026-12-26T23:54:04+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -65,13 +65,13 @@
       "descripcion": "Anime, series, películas y juegos en un solo sitio: rankings en tiempo real, fichas y tu lista personal.",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/zenith.png",
       "paquete": "com.yuk1katsume.zenith",
-      "versionCode": 6,
-      "versionName": "1.2.1",
-      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.2.1/zenith-1.2.1-6.apk",
-      "sha256": "e6f3933a54851851e1a60f09f56ddacc7e183139af05ca32f38e50e8acedf80f",
-      "tamano": 4122753,
-      "notas": "- Al marcar el último episodio de un anime terminado, pasa solo a «Completado».\n- Corregido: quitar un anime ya no borra también otras temporadas.\n- Compatible con el conector de Claude: lo que cambies desde Claude llega a MyAnimeList.\n- Los géneros se importan de MyAnimeList.",
-      "publicado": "2026-12-26T21:41:17Z",
+      "versionCode": 7,
+      "versionName": "1.2.2",
+      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.2.2/zenith-1.2.2-7.apk",
+      "sha256": "628112ede3ca3d80e2f72d54e6ef79707fc12c7e59eedb2250ec932316636aa2",
+      "tamano": 4139137,
+      "notas": "- El inicio abre casi al instante: enseña lo último guardado y lo renueva por detrás.\n- Sin conexión sigues viendo los últimos rankings.\n- Si falla una sección, las demás se ven igual.\n- Las portadas de juegos cargan antes.",
+      "publicado": "2026-12-26T23:53:48Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/zenith/1.webp",
