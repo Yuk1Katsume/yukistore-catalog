@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-26T23:54:04+00:00",
+  "generado": "2026-12-27T16:13:00+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -65,13 +65,13 @@
       "descripcion": "Anime, series, películas y juegos en un solo sitio: rankings en tiempo real, fichas y tu lista personal.",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/zenith.png",
       "paquete": "com.yuk1katsume.zenith",
-      "versionCode": 7,
-      "versionName": "1.2.2",
-      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.2.2/zenith-1.2.2-7.apk",
-      "sha256": "628112ede3ca3d80e2f72d54e6ef79707fc12c7e59eedb2250ec932316636aa2",
-      "tamano": 4139137,
-      "notas": "- El inicio abre casi al instante: enseña lo último guardado y lo renueva por detrás.\n- Sin conexión sigues viendo los últimos rankings.\n- Si falla una sección, las demás se ven igual.\n- Las portadas de juegos cargan antes.",
-      "publicado": "2026-12-26T23:53:48Z",
+      "versionCode": 8,
+      "versionName": "1.3.0",
+      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.3.0/zenith-1.3.0-8.apk",
+      "sha256": "45333335399b416961c4809fb26e0a1c30f9fa5c5ed298ec41da7dce9ab065fe",
+      "tamano": 4234013,
+      "notas": "- Mi Lista tiene secciones (Viendo, Completado, En lista…), filtro por géneros y orden por capítulos vistos, % completado, nota o título.\n- El switch MyAnimeList / AniList manda ahora en toda la app y no mezcla las dos listas.\n- Series, anime y películas muestran en qué plataformas verlas en España.\n- Los juegos muestran dónde comprarlos en digital y su precio.\n- Los buscadores ya no pierden letras y encuentran títulos en inglés.\n- Abrir un anime sin conexión ya no lo quita de tu lista.",
+      "publicado": "2026-12-27T16:12:34Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/zenith/1.webp",
