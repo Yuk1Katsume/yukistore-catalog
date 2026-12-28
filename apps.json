@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-12-28T03:38:36+00:00",
+  "generado": "2026-12-28T04:33:33+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -65,13 +65,13 @@
       "descripcion": "Anime, series, películas y juegos en un solo sitio: rankings en tiempo real, fichas y tu lista personal.",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/zenith.png",
       "paquete": "com.yuk1katsume.zenith",
-      "versionCode": 11,
-      "versionName": "1.4.0",
-      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.4.0/zenith-1.4.0-11.apk",
-      "sha256": "483f63cdffb155f5d5bcedd2e26eaa1a383038cb6c205af0fa64fe6785b0fc0f",
-      "tamano": 4283165,
-      "notas": "- Juegos: se guardan la nota, las fechas de inicio y fin, las horas, los logros y varias plataformas a la vez. Mejores portadas.\n- Reseñas en series y animes, en su idioma original y con un botón Traducir en cada una.\n- Arreglado: al subir muchos capítulos seguidos, el contador ya no se traba ni retrocede.\n- Arreglado: las fechas de emisión y el estado (en emisión o finalizado).\n- Anime: se pueden elegir años futuros, y los títulos de tu lista llevan una etiqueta con su estado.\n- Inicio: los animes en tendencia son los del momento.\n- Al tocar la portada se amplía.\n- Mi Lista: filtro de anime por temporada y año.",
-      "publicado": "2026-12-28T03:38:20Z",
+      "versionCode": 12,
+      "versionName": "1.4.1",
+      "url": "https://github.com/Yuk1Katsume/zenith-releases/releases/download/v1.4.1/zenith-1.4.1-12.apk",
+      "sha256": "47632d1fe47b94dbcd3194c7289b710a7c180918a186e878e19b6454fbcba44d",
+      "tamano": 4283169,
+      "notas": "- Arreglado: en Mi Lista, el botón Géneros salía aplastado en la pestaña Anime.",
+      "publicado": "2026-12-28T04:33:18Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/zenith/1.webp",
