@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2027-01-02T11:11:22+00:00",
+  "generado": "2027-01-02T18:43:40+00:00",
   "apps": [
     {
       "id": "yukistore",
@@ -105,13 +105,13 @@
       "descripcion": "Comida y entreno como un solo sistema: registra lo que comes con foto, voz o código de barras, sigue tus rachas y tu progreso. (Beta)",
       "icono": "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/iconos/simbio.png",
       "paquete": "com.yuk1katsume.simbio",
-      "versionCode": 25,
-      "versionName": "0.5.0-beta.20",
-      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.20/simbio-0.5.0-beta.20-25.apk",
-      "sha256": "168e6aead7ce60fc382a3d025a165ae8e10e180a9c3821d274d846982f6e8069",
-      "tamano": 92440660,
-      "notas": "La foto del plato (y la lista escrita o la nota de voz) estima también azúcares, sal, grasa saturada y fibra, y los ves al revisar antes de apuntar. Se guardan también al apuntar varias cosas como un solo plato. El coach los rellena al apuntar comida.",
-      "publicado": "2026-12-23T09:31:24Z",
+      "versionCode": 26,
+      "versionName": "0.5.0-beta.21",
+      "url": "https://github.com/Yuk1Katsume/simbio-releases/releases/download/v0.5.0-beta.21/simbio-0.5.0-beta.21-26.apk",
+      "sha256": "f4f2f28a66497ce41992262fc684fbe2a54228b0f38f16c7264a6b10ad9680b7",
+      "tamano": 92541046,
+      "notas": "Widget de la lista de la compra para la pantalla de inicio: ves lo que falta por tienda, lo marcas sin abrir la app y con + añades algo. También hay una versión para la pantalla de bloqueo, en los móviles que admiten widgets de otras apps ahí.",
+      "publicado": "2027-01-02T18:43:28Z",
       "oculta": false,
       "capturas": [
         "https://raw.githubusercontent.com/Yuk1Katsume/yukistore-catalog/main/capturas/simbio/1.webp",
